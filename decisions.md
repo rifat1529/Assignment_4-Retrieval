@@ -1,8 +1,8 @@
 # Decision record
 
-Name: Student
-Roll: 000000
-Repository URL: https://github.com/username/Assignment_4-Retrieval
+Name: Rohan Rifat
+Roll: BSSE-1529
+Repository URL: https://github.com/rifat1529/Assignment_4-Retrieval/blob/main/decisions.md
 
 ## Baseline
 
