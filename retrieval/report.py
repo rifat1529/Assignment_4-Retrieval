@@ -67,7 +67,7 @@ def main():
         RESULTS.mkdir(exist_ok=True)
         out = RESULTS / f"{args.save}.json"
         out.write_text(json.dumps({"settings": args.set, "all": now, "ms_per_query": r.ms_per_query,
-                                   "by_slice": r.by_slice}, ensure_ascii=False, indent=2))
+                                   "by_slice": r.by_slice}, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"\nsaved to {out.relative_to(ROOT)}")
 
 

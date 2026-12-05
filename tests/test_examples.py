@@ -20,6 +20,11 @@ def test_banglish_midterm_question_finds_the_revised_notice(retriever):
     assert "IIT-2026-117" in top3
 
 
+def test_library_late_fee_question_finds_notice(retriever):
+    top3 = [h["doc_id"] for h in retriever.search("library book late fee", user_role="student", k=3)]
+    assert "IIT-2026-098" in top3
+
+
 # 3. Slice gate: one type of question must not get worse than a number you choose.
 #    Remove the skip line and set MIN to protect a slice you improved.
 @pytest.mark.skip(reason="example: set MIN for your slice, then delete this line")
